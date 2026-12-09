@@ -1,0 +1,16 @@
+order_date,order_id,product,category,region,quantity,revenue,cost,customer
+2026-01-05,ORD-1001,Wireless Mouse,Electronics,West,3,4500,2700,Aarav
+2026-01-12,ORD-1002,Office Chair,Furniture,North,2,12000,7800,Diya
+2026-01-18,ORD-1003,Notebook,Stationery,South,10,1500,800,Ishaan
+2026-02-03,ORD-1004,Wireless Mouse,Electronics,East,4,6000,3600,Meera
+2026-02-14,ORD-1005,Standing Desk,Furniture,West,1,18000,12500,Arjun
+2026-02-21,ORD-1006,Pen Set,Stationery,North,8,2400,1200,Anaya
+2026-03-02,ORD-1007,Monitor,Electronics,South,2,22000,16000,Kabir
+2026-03-11,ORD-1008,Office Chair,Furniture,East,3,18000,11700,Sara
+2026-03-19,ORD-1009,Notebook,Stationery,West,15,2250,1200,Vihaan
+2026-04-04,ORD-1010,Monitor,Electronics,North,1,11000,8000,Ira
+2026-04-15,ORD-1011,Standing Desk,Furniture,South,2,36000,25000,Reyansh
+2026-04-22,ORD-1012,Pen Set,Stationery,East,12,3600,1800,Myra
+2026-05-07,ORD-1013,Wireless Mouse,Electronics,West,5,7500,4500,Advik
+2026-05-16,ORD-1014,Office Chair,Furniture,North,1,6000,3900,Anvi
+2026-05-28,ORD-1015,Notebook,Stationery,South,20,3000,1600,Ayaan
